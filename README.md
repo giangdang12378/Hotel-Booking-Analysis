@@ -1,4 +1,4 @@
-# 🏨 Hotel Booking Analysis
+# Hotel Booking Analysis
 
 An end-to-end **Data Analytics** and **Machine Learning** project built using **Python** and **Power BI**.
 
@@ -257,7 +257,7 @@ pip install -r requirements.txt
 
 ---
 
-# 👤 Author
+# Author
 
 **Ho Giang Dang**
 
