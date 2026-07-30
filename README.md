@@ -93,7 +93,7 @@ Developed an interactive dashboard consisting of three pages.
 
 ### Executive Overview
 
-![Executive Overview](images/executive_overview.png)
+![Executive Overview](images/Executive_Overview.png)
 
 Shows:
 
@@ -108,7 +108,7 @@ Shows:
 
 ### Cancellation Analysis
 
-![Cancellation Analysis](images/cancellation_analysis.png)
+![Cancellation Analysis](images/Cancellation_Analysis.png)
 
 Analyzes cancellation behavior by:
 
@@ -122,7 +122,7 @@ Analyzes cancellation behavior by:
 
 ### Customer & Booking Insights
 
-![Customer Insights](images/customer_booking_insights.png)
+![Customer Insights](images/Customer_&_Booking_Insights.png)
 
 Provides insights into:
 
